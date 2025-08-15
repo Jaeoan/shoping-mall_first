@@ -1,0 +1,157 @@
+/* ===== Normalize CSS ===== */
+
+.start{
+  opacity:0;
+}
+
+.end{
+  opacity:1;
+  transition: opacity 0.5s;
+}
+
+
+html {
+  line-height: 1.15; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  display: block;
+}
+
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+hr {
+  height: 0;
+  color: inherit;
+}
+
+abbr[title] {
+  text-decoration: underline dotted;
+}
+.cart-page {
+  width: 100%;
+  max-width: none;
+}
+
+b,
+strong {
+  font-weight: bolder;
+}
+.navbar {
+  width: 100% !important;
+}
+
+.navbar .container {
+  max-width: 100% !important;
+}
+
+code,
+kbd,
+samp {
+  font-family: monospace, monospace;
+  font-size: 1em;
+}
+
+small {
+  font-size: 80%;
+}
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+img {
+  border-style: none;
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 100%;
+  line-height: 1.15;
+  margin: 0;
+}
+
+button,
+input {
+  overflow: visible;
+}
+
+button,
+select {
+  text-transform: none;
+}
+
+
+
+textarea {
+  overflow: auto;
+}
+
+[hidden] {
+  display: none;
+}
+
+.main-bg{
+ 
+  height:300px;
+  background-size: cover;
+  background-position: center;
+background-color: blue;
+}
+
+.card{
+
+  justify-content: space-between; /* 박스 사이 간격 */
+  gap: 20px; /* 또는 gap으로 여백 추가 */
+}
+
+.box {
+  margin-top:10px;
+  width: 300px;
+  height: 300px;
+  
+  text-align: center;
+  line-height: 100px;
+  border-radius: 10px;
+}
+
+/* ✅ 전폭 고정: body를 블록으로 돌려놓기 */
+body {
+  display: block;   /* 기존 flex 제거 */
+  width: 100%;
+}
+
+/* 혹시 모를 상위 제한까지 싹 제거 */
+html, body, #root, .App {
+  width: 100%;
+  max-width: none;
+}
+
+/* 네비바는 항상 전폭 */
+.navbar { width: 100% !important; }
+.navbar .container,
+.navbar .container-fluid { max-width: 100% !important; }
